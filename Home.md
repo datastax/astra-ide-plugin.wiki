@@ -6,12 +6,13 @@ This documentation serves as a guide for using Astra DB in JetBrains products wi
 
 ## Contents:
 <ol> 
-<li> Getting Started / Connecting to Astra DB 
+<li> Getting Started
 <ol>
 <li> Register
 <li> Login
 <li> Creating an access token
 <li> Astra Config File 
+<li> Adding Data
 </ol>
 <li> Astra Explorer View
 <ol> 
