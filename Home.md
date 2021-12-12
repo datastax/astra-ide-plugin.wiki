@@ -29,7 +29,7 @@ This documentation serves as a guide for using Astra DB in JetBrains products wi
 <li> Frequently Asked Questions (FAQs)
 <ol>
 <li> How do I get started?
-<li> How do I do CRUD operations on data
+<li> How do I do CRUD operations on data?
 <li> Why can't I do [xyz]?
 </ol>
 <li> Road Map
