@@ -7,7 +7,7 @@ This documentation serves as a guide for using Astra DB in JetBrains products wi
 ## Contents:
 <ol> 
 <li> Getting Started
-<ol start="1.1">
+<ol>
 <li> Register
 <li> Login
 <li> Creating an access token
