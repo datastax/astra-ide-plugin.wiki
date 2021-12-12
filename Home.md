@@ -23,7 +23,7 @@ This documentation serves as a guide for using Astra DB in JetBrains products wi
 <ol>
 <li> Document Browsing
 <li> Document Editing
-<li> Table Viewer
+<li> Table Viewing
 <li> Table Editing
 </ol>
 <li> Frequently Asked Questions (FAQs)
