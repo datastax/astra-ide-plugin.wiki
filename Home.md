@@ -25,4 +25,11 @@ This documentation serves as a guide for using Astra DB in JetBrains products wi
 <li> Table Viewer
 <li> Table Editing
 </ol>
+<li> Frequently Asked Questions (FAQ)
+<ol>
+<li> How do I get started?
+<li> How do I do CRUD operations on data
+<li> Why can't I do [xyz]?
+</ol>
+<li> Road Map
 </ol>
