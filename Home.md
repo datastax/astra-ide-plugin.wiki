@@ -16,18 +16,19 @@ This documentation serves as a guide for getting started and using Astra DB in J
 </ol>
 <li> [[Astra Explorer View|Astra Explorer View]]
 <ol> 
-<li> Plugin Control
-<li> Database Operations
+<li> [[ Plugin Control| Astra-Explorer-View#plugin-control ]]
+<li> [[ Database Operations| Astra-Explorer-View#database-operations ]]
 </ol>
 <li> [[Exploring and Editing Data|Exploring and Editing Data]]
 <ol>
-<li> Document Browsing
-<li> Document Editing
-<li> Table Viewing
-<li> Table Editing
+<li> [[ Document Browsing| Exploring-and-Editing-Data#document-browsing ]]
+<li> [[ Document Editing| Exploring-and-Editing-Data#document-editing ]]
+<li> [[ Table Viewing| Exploring-and-Editing-Data#table-viewing ]]
+<li> [[ Table Editing| Exploring-and-Editing-Data#table-editing ]]
 </ol>
 <li> [[Frequently Asked Questions (FAQs)|Frequently Asked Questions (FAQs)]]
 <ol>
+<li> [[ How do I get started?| Exploring-and-Editing-Data#how-do-i-get-started? ]]
 <li> How do I get started?
 <li> How do I do CRUD operations on data?
 <li> What does this error message mean?
