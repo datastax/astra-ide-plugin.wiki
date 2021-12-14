@@ -8,7 +8,7 @@ This documentation serves as a guide for getting started and using Astra DB in J
 <ol> 
 <li> [[Getting Started|Getting-Started]]
 <ol>
-<li>[Register](https://github.com/datastax/astra-ide-plugin/wiki/Getting-Started#register)
+<li> [[ Register | Getting_Started#Register ]]
 <li> Login
 <li> Creating an access token
 <li> Astra Config File 
