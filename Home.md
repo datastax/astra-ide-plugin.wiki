@@ -30,8 +30,8 @@ This documentation serves as a guide for using Astra DB in JetBrains products wi
 <ol>
 <li> How do I get started?
 <li> How do I do CRUD operations on data?
-<li> What does [abc] error message mean?
-<li> Why can't I do [xyz]?
+<li> What does this error message mean?
+<li> Why can't I do every/all operations?
 </ol>
 <li> Road Map
 </ol>
