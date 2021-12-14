@@ -1,0 +1,4 @@
+-How do I get started?
+-How do I do CRUD operations on data?
+-What does this error message mean?
+-Why can't I do every/all operations?
