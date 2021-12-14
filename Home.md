@@ -32,7 +32,6 @@ This documentation serves as a guide for getting started and using Astra DB in J
 <li> [[ How do I preform CRUD operations on data?| Frequently-Asked-Questions-(FAQs)#how-do-i-perform-crud-operations-on-data ]]
 <li> [[ What does this error message mean?| Frequently-Asked-Questions-(FAQs)#what-does-this-error-message-mean ]]
 <li> [[ Why can't I do every/all operations?| Frequently-Asked-Questions-(FAQs)#why-cant-i-do-everyall-operations ]]
-<li> Why can't I do every/all operations?
 </ol>
 <li> [[Road Map|Road Map]]
 </ol>
