@@ -1,6 +1,6 @@
 # Welcome to the astra-ide-plugin wiki!
 
-This documentation serves as a guide for using Astra DB in JetBrains products with the official DataStax plugin.
+This documentation serves as a guide for getting started and using Astra DB in JetBrains products with the official DataStax plugin.
 
 ***
 
