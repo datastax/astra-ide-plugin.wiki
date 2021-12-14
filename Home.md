@@ -28,7 +28,6 @@ This documentation serves as a guide for getting started and using Astra DB in J
 </ol>
 <li> [[Frequently Asked Questions (FAQs)|Frequently Asked Questions (FAQs)]]
 <ol>
-<ol>
 <li> How do I get started?
 <li> How do I do CRUD operations on data?
 <li> What does this error message mean?
