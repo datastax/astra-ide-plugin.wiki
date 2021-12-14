@@ -6,9 +6,9 @@ This documentation serves as a guide for getting started and using Astra DB in J
 
 ## Contents:
 <ol> 
-<li> [[Getting Started|Getting Started]]
+<li> [[Getting Started|Getting-Started]]
 <ol>
-<li> [Register](Getting Started#Register)
+<li> [Register](Getting-Started#Register)
 <li> Login
 <li> Creating an access token
 <li> Astra Config File 
