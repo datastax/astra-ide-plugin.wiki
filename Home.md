@@ -10,7 +10,7 @@ This documentation serves as a guide for getting started and using Astra DB in J
 <ol>
 <li> [[ Register | Getting-Started#Register ]]
 <li> [[ Login | Getting-Started#Login ]]
-<li> [[ Creating an access token| Getting-Started#Creating_an_access_token ]]
+<li> [[ Creating an access token| Getting-Started#creating-an-access-token ]]
 <li> Astra Config File 
 <li> Adding Sample Data
 </ol>
