@@ -1,2 +1,2 @@
--Plugin Control
--Database Operations
+## Plugin Control
+## Database Operations
