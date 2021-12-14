@@ -1,1 +1,1 @@
-Getting Started | Config File | Explorer View | CRUD Operations | FAQs | Road Map
+Getting Started | Config File | Explorer View | Exploring and Editing Data | FAQs | Road Map
