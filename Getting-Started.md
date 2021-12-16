@@ -26,7 +26,7 @@ A popup will appear alerting the user that continuing will generate an admin lev
 
 After agreeing the plugin request DataStax to generate a token and should reload after a short timeout. The plugin will also open the config file so the user can verify a token has been inserted into it.
 
-[[images/generate_timeout.png]]
+
 
 Once loaded the Astra Explorer Tool Window will be populated with the databases available to role for the given token selected in the profiles list. If the the explorer window does not auto refresh the user should reload the profiles config by clicking the link in the notifications. 
 
