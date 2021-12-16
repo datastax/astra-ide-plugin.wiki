@@ -11,6 +11,6 @@ After creating an account you should receive a verification email. Once the acco
 When the plugin is loaded with no configuration file the plugin will ask the user to get a key 
 [[images/no_config.png|alt=no config file]]
 
-## Creating other access tokens
+## Creating Other Tokens
 ## Astra Config File
 ## Adding Sample Data
