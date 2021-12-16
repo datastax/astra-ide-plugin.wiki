@@ -50,7 +50,7 @@ Before continuing it is _**highly**_ recommended that users download the token. 
 
 [[images/new_token.png]]
 
-To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select reload in the Astra Explorer. Not saving the file will result in loading the previous version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
+To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select Reload Profiles in the Astra Explorer. Not saving the file will result in loading the previous version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
 ## Astra Config File
 
 
