@@ -10,11 +10,11 @@ After creating an account you should receive a verification email. Once the acco
 ## Login and Generate Token
 When the plugin is loaded with no configuration file the plugin will ask the user to get a token. 
 
-[[images/no_config.png]]
+[[images/no_config_b.png]]
 
 Clicking the notification link will open a CEF browser window with the Astra DB login page.
 
-[[images/astra_login.png]]
+[[images/astra_login_b.png]]
 
 Once logged in the browser will load the user's dashboard, and close after obtaining the credentials needed for token generation.
 
@@ -22,15 +22,36 @@ Once logged in the browser will load the user's dashboard, and close after obtai
 
 A popup will appear alerting the user that continuing will generate an admin level token in the associated DataStax account.
 
-[[images/agree_and_create_token.png]]
+[[images/agree_and_create_token_b.png]]
 
 After agreeing the plugin request DataStax to generate a token and should reload after a short timeout. The plugin will also open the config file so the user can verify a token has been inserted into it.
 
 [[images/generate_timeout_fix.png]]
 
-Once loaded the Astra Explorer Tool Window will be populated with the databases available to role for the given token selected in the profiles list. If the the explorer window does not auto refresh the user should reload the profiles config by clicking the link in the notifications. 
+Once loaded the Astra Explorer Tool Window will be populated with the databases available to role for the given token selected in the profiles list. If the the explorer window does not auto refresh the user should reload the Astra Config File by clicking the link in the notifications. 
 
 [[images/plugin_loaded.png]]
 ## Creating Other Tokens
+To generate a token for a different role user must navigate to the Organization Settings from the DataStax dashboard. 
+
+[[images/dashboard_token_gen.png]]
+
+Once on this page the user should select the Token Management from the menu on the left.
+
+[[images/org_settings_token_gen.png]]
+
+Next the user should select the desired role from the drop-down list, then select the Generate Token button.
+
+[[images/select_role.png]]
+
+[[images/generate_token.png]]
+
+Before continuing it is _**highly**_ recommended that users download the token. Once a user has navigated away from this page the token can not be retrieved, and another token must be created.
+
+[[images/new_token.png]]
+
+To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select reload in the Astra Explorer. Not saving the file will result in loading the version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
 ## Astra Config File
+
+
 ## Adding Sample Data
