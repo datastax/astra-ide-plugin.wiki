@@ -9,8 +9,8 @@ This documentation serves as a guide and reference for using Astra DB in JetBrai
 <li> [[Getting Started|Getting-Started]]
 <ol>
 <li> [[ Register | Getting-Started#Register ]]
-<li> [[ Login | Getting-Started#Login ]]
-<li> [[ Creating an access token| Getting-Started#creating-an-access-token ]]
+<li> [[ Login and Generate Token | Getting-Started#login-and-generate-token ]]
+<li> [[ Creating other access tokens| Getting-Started#creating-other-access-tokens ]]
 <li> [[ Astra Config File| Getting-Started#astra-config-file ]]
 <li> [[ Adding Sample Data| Getting-Started#adding-sample-data ]]
 </ol>
