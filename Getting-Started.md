@@ -24,7 +24,7 @@ A popup will appear alerting the user that continuing will generate an admin lev
 
 [[images/agree_and_create_token_b.png]]
 
-After agreeing the plugin request DataStax to generate a token and should reload after a short timeout. The plugin will also open the config file so the user can verify a token has been inserted into it.
+After agreeing the plugin will request DataStax to generate a token and should reload after a short timeout. The plugin will also open the config file so the user can verify a token has been inserted into it.
 
 [[images/generate_timeout_fix.png]]
 
@@ -50,7 +50,7 @@ Before continuing it is _**highly**_ recommended that users download the token. 
 
 [[images/new_token.png]]
 
-To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select reload in the Astra Explorer. Not saving the file will result in loading the version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
+To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select reload in the Astra Explorer. Not saving the file will result in loading the previous version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
 ## Astra Config File
 
 
