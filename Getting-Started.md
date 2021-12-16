@@ -22,8 +22,15 @@ Once logged in the browser will load the user's dashboard, and close after obtai
 
 A popup will appear alerting the user that continuing will generate an admin level token in the associated DataStax account.
 
-[[images/agree_and_create_token]]
+[[images/agree_and_create_token.png]]
 
+After agreeing the plugin request DataStax to generate a token and should reload after a short timeout. The plugin will also open the config file so the user can verify a token has been inserted into it.
+
+[[images/generate_timeout.png]]
+
+Once loaded the Astra Explorer Tool Window will be populated with the databases available to role for the given token selected in the profiles list. If the the explorer window does not auto refresh the user should reload the profiles config by clicking the link in the notifications. 
+
+[[images/
 ## Creating Other Tokens
 ## Astra Config File
 ## Adding Sample Data
