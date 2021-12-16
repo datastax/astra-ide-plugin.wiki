@@ -16,7 +16,7 @@ Clicking the notification link will open a CEF browser window with the Astra DB 
 
 [[images/astra_login.png]]
 
-After logging in the browser will load the user's dashboard, obtaining the credentials needed for token generation.
+Once logged in the browser will load the user's dashboard, and close after obtaining the credentials needed for token generation.
 
 [[images/login_loading.png]]
 
