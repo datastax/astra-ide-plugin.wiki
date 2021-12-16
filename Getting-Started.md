@@ -7,10 +7,10 @@ After creating an account you should receive a verification email. Once the acco
 
 [[images/dashboard.png|alt=astra db dashboard]]
 
-## Login
+## Login and Generate Token
 When the plugin is loaded with no configuration file the plugin will ask the user to get a key 
 [[images/no_config.png|alt=no config file]]
 
-## Creating an access token
+## Creating other access tokens
 ## Astra Config File
 ## Adding Sample Data
