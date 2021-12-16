@@ -4,7 +4,7 @@ This documentation serves as a guide and reference for using Astra DB in JetBrai
 
 ***
 
-## Doc Contents
+## Contents
 <ol> 
 <li> [[Getting Started|Getting-Started]]
 <ol>
