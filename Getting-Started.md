@@ -30,7 +30,7 @@ After agreeing the plugin request DataStax to generate a token and should reload
 
 Once loaded the Astra Explorer Tool Window will be populated with the databases available to role for the given token selected in the profiles list. If the the explorer window does not auto refresh the user should reload the profiles config by clicking the link in the notifications. 
 
-[[images/plugin_loaded]]
+[[images/plugin_loaded.png]]
 ## Creating Other Tokens
 ## Astra Config File
 ## Adding Sample Data
