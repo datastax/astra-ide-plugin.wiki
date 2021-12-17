@@ -54,6 +54,10 @@ To use the new token in the DataStax plugin users should copy and paste the toke
 ## Astra Config File
 
 
-## Adding Sample Data
+## Adding Sample Table Data
+
+## Adding Sample JSON Data
 
 ## Sample JSON Data
+
+``
