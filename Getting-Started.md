@@ -51,13 +51,30 @@ Before continuing it is _**highly**_ recommended that users download the token. 
 [[images/new_token.png]]
 
 To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select Reload Profiles in the Astra Explorer. Not saving the file will result in loading the previous version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
-## Astra Config File
 
+## Astra Config File
+Profiles for the plugin are stored in Astra Config File, which is a TOML file. The '#' character denotes lines that are commented out and not parsed.
+Most of the config file contains important comments for using DataStax tokens and maintaining account security. The bottom section contains the information that is parsed by the plugin and used for populating the profile dropdown.
+### Errors
+There are three error conditions for loading the file:
+1. No config file exist (as seen in picture one of the Login and Generate Token section above)
+2. The config file exist but there is a formatting issue keeping it from being parsed.
+
+[[images/error_cond_2.png]]
+
+3. The config file exist, and it can load, but either the token format is wrong or the token is not valid.
+Condition two will result in the error below being displayed.
+
+[[images/error_cond_3.png]]
+
+Note the More Info link in the notification. This will create a popup which displays additional information about the invalid tokens. 
+
+### Formatting Profile Names
 
 ## Adding Sample Table Data
 
 ## Adding Sample JSON Data
 
 ## Sample JSON Data
-
+Below is the sample data used in the above section and can be used as dummy data for testing.
 ``
