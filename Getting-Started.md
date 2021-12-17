@@ -55,3 +55,5 @@ To use the new token in the DataStax plugin users should copy and paste the toke
 
 
 ## Adding Sample Data
+
+## Sample JSON Data
