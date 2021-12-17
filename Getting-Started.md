@@ -32,7 +32,7 @@ Once loaded the Astra Explorer Tool Window will be populated with the databases 
 
 [[images/plugin_loaded.png]]
 ## Creating Other Tokens
-To generate a token for a different role user must navigate to the Organization Settings from the DataStax dashboard. 
+To generate a token for a different role users must navigate to the Organization Settings from the DataStax dashboard. 
 
 [[images/dashboard_token_gen.png]]
 
