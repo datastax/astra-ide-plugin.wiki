@@ -3,8 +3,8 @@
 This documentation serves as a guide and reference for using Astra DB in JetBrains products with the official DataStax plugin.
 
 ***
+## Adding Sample Table Data
 
-## Contents
 <ol> 
 <li> [[Getting Started|Getting-Started]]
 <ol>
@@ -12,7 +12,8 @@ This documentation serves as a guide and reference for using Astra DB in JetBrai
 <li> [[Login and Generate Token | Getting-Started#login-and-generate-token]]
 <li> [[Creating Other Tokens| Getting-Started#creating-other-tokens]]
 <li> [[Astra Config File| Getting-Started#astra-config-file]]
-<li> [[Adding Sample Data| Getting-Started#adding-sample-data]]
+<li> [[Adding Sample Data| Getting-Started#adding-sample-table-data]]
+<li> [[Adding Sample Data| Getting-Started#adding-sample-json-data]]
 <li> [[Sample JSON Data| Getting-Started#sample-json-data]]
 </ol>
 <li> [[Astra Explorer View|Astra Explorer View]]
