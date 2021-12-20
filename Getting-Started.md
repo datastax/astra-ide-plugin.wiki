@@ -94,4 +94,4 @@ Additionally the following behavior should be noted:
 
 
 ## Sample JSON Data
-[[mock_data.json]]
+[Link to mock data](https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/mock_data.json)
