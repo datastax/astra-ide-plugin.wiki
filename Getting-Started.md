@@ -60,8 +60,8 @@ Most of the config file contains important comments for using DataStax tokens an
 There are three error conditions for loading the file:
 1. No config file exist (as seen in picture one of the Login and Generate Token section above)
 2. The config file exist but there is a formatting issue keeping it from being parsed.
-2.1 There are multiple profiles with the same name.
-2.2 There are missing quotations or profile names with spaces.
+> * There are multiple profiles with the same name.
+> * There are missing quotations or profile names with spaces.
 
 [[images/error_cond_2.png]]
 
