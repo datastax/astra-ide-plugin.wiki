@@ -53,12 +53,15 @@ Before continuing it is _**highly**_ recommended that users download the token. 
 To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select Reload Profiles in the Astra Explorer. Not saving the file will result in loading the previous version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
 
 ## Astra Config File
-Profiles for the plugin are stored in Astra Config File, which is a TOML file. The '#' character denotes lines that are commented out and not parsed.
+Profiles for the plugin are stored in Astra Config File, which is a TOML file. The plugin uses [Konf by uchuhimo](https://github.com/uchuhimo/konf) for parsing the configuration file. The '#' character denotes lines that are commented out and not parsed. 
+
 Most of the config file contains important comments for using DataStax tokens and maintaining account security. The bottom section contains the information that is parsed by the plugin and used for populating the profile dropdown.
 ### Errors
 There are three error conditions for loading the file:
 1. No config file exist (as seen in picture one of the Login and Generate Token section above)
 2. The config file exist but there is a formatting issue keeping it from being parsed.
+2.1 There are multiple profiles with the same name.
+2.2 There are missing quotations or profile names with spaces.
 
 [[images/error_cond_2.png]]
 
@@ -70,10 +73,23 @@ Condition two will result in the error below being displayed.
 Note the More Info link in the notification. This will create a popup which displays additional information about the invalid tokens. 
 
 ### Formatting Profile Names
+Generally there are three (3) rules for profiles in the Astra Config File:
+1. Profile names must be unique.
+2. Profile names don't need to be quoted, however only quoted names may contain spaces.
+3. Token strings must be quoted.
+
+Additionally the following behavior should be noted:
+* Underscores in unquoted names are ignored.
+* Dashes in quoted/unquoted names remain.
+* Examples of functional profile names can be seen in the picture below.
+
+[[images/astra_config_file.png]]
 
 ## Adding Sample Table Data
 
+
 ## Adding Sample JSON Data
+
 
 ## Sample JSON Data
 Below is the sample data used in the above section and can be used as dummy data for testing.
