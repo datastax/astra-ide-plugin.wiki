@@ -72,6 +72,7 @@ Condition two will result in the error below being displayed.
 
 Note the More Info link in the notification. This will create a popup which displays additional information about the invalid tokens. 
 
+[[images/error_cond_more_info.png]]
 ### Formatting Profile Names
 Generally there are three (3) rules for profiles in the Astra Config File:
 1. Profile names must be unique.
@@ -84,7 +85,7 @@ Additionally the following behavior should be noted:
 * Multiple profiles can contain the same token.
 * Examples of functional profile names can be seen in the picture below.
 
-[[images/astra_config_file.png]]
+[[images/config_file.png]]
 
 ## Adding Sample Table Data
 
