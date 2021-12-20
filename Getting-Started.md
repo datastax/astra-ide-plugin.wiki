@@ -81,6 +81,7 @@ Generally there are three (3) rules for profiles in the Astra Config File:
 Additionally the following behavior should be noted:
 * Underscores in unquoted names are ignored.
 * Dashes in quoted/unquoted names remain.
+* Multiple profiles can contain the same token.
 * Examples of functional profile names can be seen in the picture below.
 
 [[images/astra_config_file.png]]
