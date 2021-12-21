@@ -52,8 +52,11 @@ NOTE: If a DB shows a status message then users are unable to delete the DB or c
 ### Create a Keyspace
 Creating a keyspace is accomplished by right clicking on the desired DB in the Astra Explorer View and selecting Create Keyspace. Then type a unique name for the keyspace and click Create.
 
-
+[[images/create_keyspace_1.png]]
+[[images/create_keyspace_2.png]]
+[[images/create_keyspace_3.png]]
 
 ### Delete a Keyspace
-As of the writing of this doc, the Delete Keyspace selection does NOT function. However, it is on the roadmap and it can be found by right clicking a keyspace in the Astra Explorer View.
+As of the writing of this doc, the Delete Keyspace selection does NOT function, and it will throw an error. However, it is on the roadmap and it can be found by right clicking a keyspace in the Astra Explorer View.
 
+[[images/delete_keyspace_error.png]]
