@@ -88,7 +88,29 @@ Additionally the following behavior should be noted:
 [[images/config_file.png]]
 
 ## Adding Sample Table Data
+As of the current writing of this wiki doc, there is not currently a way to load **table** data into a DB via the plugin. However adding data through the DataStax Astra dashboard is simple enough. The first step is to create a DB, if you do not have one:
 
+[[images/load_data_a1.png]]
+
+[[images/load_data_a2.png]]
+
+Then select the DB you you would like to use, and select Load Data in the upper right of the dashboard.
+
+[[images/load_data_a3.png]]
+
+You can drop a CSV in the upload area or use mock table data provided by DataStax, we will do the second:
+[[images/load_data_a4.png]]]
+
+If you want to use a different name for the table do it here, then scroll down to the bottom. 
+[[images/load_data_a5.png]]
+
+At the bottom of the page you will type and select and index. As of writing this doc the plugin does not support editing tables with composite keys, so only select one partition key and no clustering columns if you'd like to edit this data later.
+[[images/load_data_a6.png]]
+Select the keyspace to put the data in.
+[[images/load_data_a7.png]]
+Return to the IDE and open the table by double clicking on the appropriate table in the plugin explorer. 
+
+[[images/load_data_a8.png]]
 
 ## Adding Sample JSON Data
 
