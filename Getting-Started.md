@@ -104,7 +104,7 @@ You can drop a CSV in the upload area or use mock table data provided by DataSta
 If you want to use a different name for the table do it here, then scroll down to the bottom. 
 [[images/load_data_a5.png]]
 
-At the bottom of the page you will type and select and index. As of writing this doc the plugin does not support editing tables with composite keys, so only select one partition key and no clustering columns if you'd like to edit this data later.
+At the bottom of the page you will type and select an index. As of writing this doc the plugin does not support editing tables with composite keys, so only select one partition key and no clustering columns if you'd like to edit this data later.
 [[images/load_data_a6.png]]
 Select the keyspace to put the data in.
 [[images/load_data_a7.png]]
