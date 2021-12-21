@@ -53,7 +53,7 @@ Before continuing it is _**highly**_ recommended that users download the token. 
 To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select Reload Profiles in the Astra Explorer. Not saving the file will result in loading the previous version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
 
 ## Astra Config File
-Profiles for the plugin are stored in Astra Config File, which is a TOML file. The plugin uses [Konf by uchuhimo](https://github.com/uchuhimo/konf) for parsing the configuration file. The '#' character denotes lines that are commented out and not parsed. 
+Profiles for the plugin are stored in the Astra Config File, which is a TOML file. The plugin uses [Konf by uchuhimo](https://github.com/uchuhimo/konf) for parsing the configuration file. The '#' character denotes lines that are commented out and not parsed. 
 
 Most of the config file contains important comments for using DataStax tokens and maintaining account security. The bottom section contains the information that is parsed by the plugin and used for populating the profile dropdown.
 ### Errors
