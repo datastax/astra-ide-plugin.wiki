@@ -29,9 +29,26 @@ It should be noted that all database operations are asynchronous and may take ti
 ### Create a Database
 Creating a database is accomplished by right clicking on Databases in the Astra Explorer View. Each option in the popup window must be filled in order to successfully create a database. 
 
+[[images/create_db_1.png]]
+
+[[images/create_db_2.png]]
+
+[[images/create_db_3.png]]
+
+[[images/create_db_4.png]]
+
 ### Delete a Database
 To delete a database right click it in the Astra Explorer View and select Delete Database. Then select OK to delete the database.
 
+[[images/delete_db_1.png]]
+
+[[images/delete_db_2.png]]
+
+[[images/delete_db_3.png]]
+
+NOTE: If a DB shows a status message then users are unable to delete the DB or create a keyspace in it until the status changes to active.
+
+[[images/db_terminating_delete.png]]
 ### Create a Keyspace
 Creating a keyspace is accomplished by right clicking on the desired DB in the Astra Explorer View and selecting Create Keyspace. Then type a unique name for the keyspace and click Create.
 
