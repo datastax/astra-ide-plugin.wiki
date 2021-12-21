@@ -66,7 +66,7 @@ There are three error conditions for loading the file:
 [[images/error_cond_2.png]]
 
 3. The config file exist, and it can load, but either the token format is wrong or the token is not valid.
-Condition two will result in the error below being displayed.
+Condition two will result in the error below being displayed. (All profiles with valid tokens will load)
 
 [[images/error_cond_3.png]]
 
