@@ -125,7 +125,7 @@ Next create a scratch file and select JSON. Then select the DB, Keyspace, and co
 [[images/load_data_b7.png]]
 [[images/load_data_b8.png]]
 
-Copy and paste the data from the JSON below in, select Insert Documents in the toolbar, and wait for the confirmation.
+Copy and paste the data from the Sample JSON Data file below, select Insert Documents in the toolbar, and wait for the confirmation notification.
 [[images/load_data_b9.png]]
 [[images/load_data_b10.png]]
 [[images/load_data_b11.png]]
@@ -136,3 +136,5 @@ Finally, select your collection from the Astra Explorer. If you do not see your 
 
 ## Sample JSON Data
 [Link to mock data](https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/mock_data.json)
+
+## Adding an index to the sample table
