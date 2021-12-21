@@ -12,7 +12,7 @@ Below all of the parts of the Explorer View are labeled. A description of those 
 > c) Selection for reloading (reparsing) the Astra Config File. 
 NOTE: This file is outside the IDE, and does not auto-save. Any desired changes must be saved prior to reloading
 
-2. Selection for reloading the Astra Explorer View
+2. Refresh button for the Astra Explorer View
 > This reloads the Databases and associated listings in the view.
 NOTE: Any open tables or collections are NOT reloaded with this button.
 
