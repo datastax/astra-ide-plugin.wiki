@@ -27,13 +27,13 @@ NOTE: Any open tables or collections are NOT reloaded with this button.
 It should be noted that all database operations are asynchronous and may take time to be fulfilled. Thus a created DB may not appear instantly, and a deleted DB will take time to be removed. While DataStax provides markers for indicating the status of a DB, it does not have indicators for the status of entities contained therein. This means that newly created entities may not appear immediately in the Astra Explorer View and it may need to be refreshed multiple times over a period of time until the server (specifically the responding Casandra node) has a live copy of newly created entities.
 
 ### Create a Database
-Creating a DB is accomplished by right clicking on Databases in the Astra Explorer View. Once selected each option in the popup form must be filled in order to successfully create a DB.
+Creating a database is accomplished by right clicking on Databases in the Astra Explorer View. Each option in the popup window must be filled in order to successfully create a database. 
 
 ### Delete a Database
-To delete a DB right click it in the Astra Explorer View and select Delete Database. Then select OK to delete the DB.
+To delete a database right click it in the Astra Explorer View and select Delete Database. Then select OK to delete the database.
 
 ### Create a Keyspace
-Creating a keyspace is accomplished by right clicking on the desired DB in the Astra Explorer View. Then type a unique name for the keyspace and click Create.
+Creating a keyspace is accomplished by right clicking on the desired DB in the Astra Explorer View and selecting Create Keyspace. Then type a unique name for the keyspace and click Create.
 
 ### Delete a Keyspace
 As of the writing of this doc, the Delete Keyspace selection does NOT function. However, it is on the roadmap and it can be found by right clicking a keyspace in the Astra Explorer View.
