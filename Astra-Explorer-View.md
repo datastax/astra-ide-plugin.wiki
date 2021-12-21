@@ -5,7 +5,7 @@ The tool window seen on the left side of the IDE (in the picture below) is the A
 Below all of the parts of the Explorer View are labeled. A description of those labels follows:
 
 1. Profile selection dropdown
-> a) Selectable list of profiles with valid tokens. Default will always appear first.
+> a) Selectable list of profiles with valid tokens. The default profile will always appear first.
 
 > b) Selection for editing the config file.
 
