@@ -24,7 +24,7 @@ NOTE: Any open tables or collections are NOT reloaded with this button.
 [[images/astra_explorer_arrows.png]]
 
 ## Database Operations
-It should be noted that all database operations are asynchronous and may take time to be fulfilled. Thus a created DB may not appear instantly, and a deleted DB will take time to be removed. While DataStax provides markers for indicating the status of a DB, it does not have indicators for the status of entities contained therein. This means that newly created entities may not appear immediately in the Astra Explorer View and it may need to be refreshed multiple times over a period of time until servers (specifically the responding Casandra node) has a live copy of newly created entities.
+It should be noted that all database operations are asynchronous and may take time to be fulfilled. Thus a created DB may not appear instantly, and a deleted DB will take time to be removed. While DataStax provides markers for indicating the status of a DB, it does not have indicators for the status of entities contained therein. This means that newly created entities may not appear immediately in the Astra Explorer View and it may need to be refreshed multiple times over a period of time until the server (specifically the responding Casandra node) has a live copy of newly created entities.
 
 ### Create a Database
 Creating a DB is accomplished by right clicking on Databases in the Astra Explorer View. Once selected each option in the popup form must be filled in order to successfully create a DB.
