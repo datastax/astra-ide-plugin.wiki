@@ -4,13 +4,17 @@ The tool window seen on the left side of the IDE (in the picture below) is the A
 
 Below all of the parts of the Explorer View are labeled. A description of those labels follows:
 1. 
-> a)
+> a) 
+
 > b)
+
 > c)
+
 2. 
 > 
 3.
 > a)
+
 > b)
 
 
