@@ -108,12 +108,31 @@ At the bottom of the page you will type and select an index. As of writing this 
 [[images/load_data_a6.png]]
 Select the keyspace to put the data in.
 [[images/load_data_a7.png]]
-Return to the IDE and open the table by double clicking on the appropriate table in the plugin explorer. 
+Return to the IDE and open the table by double clicking on the appropriate table in the plugin explorer. (NOTE: As of the writing of this Doc right clicking and opening the w
 
 [[images/load_data_a8.png]]
 
 ## Adding Sample JSON Data
+To add JSON data into a DB you must first create a collection for inserting documents into. In the Astra Explorer right click a keyspace in a DB and select Create Collection, then name the collection and click Create. A notification will let you know if the operation was successful.
+[[images/load_data_b1.png]]
+[[images/load_data_b2.png]]
+[[images/load_data_b3.png]]
 
+Next create a scratch file and select JSON. Then select the DB, Keyspace, and collection you created in the previous step.
+[[images/load_data_b4.png]]
+[[images/load_data_b5.png]]
+[[images/load_data_b6.png]]
+[[images/load_data_b7.png]]
+[[images/load_data_b8.png]]
+
+Copy and paste the data from the JSON below in, select Insert Documents in the toolbar, and wait for the confirmation.
+[[images/load_data_b9.png]]
+[[images/load_data_b10.png]]
+[[images/load_data_b11.png]]
+
+Finally, select your collection from the Astra Explorer. If you do not see your collection listed select refresh to reload the list. (See Astra Explorer Controller)
+[[images/load_data_b12.png]]
+[[images/load_data_b13.png]]
 
 ## Sample JSON Data
 [Link to mock data](https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/mock_data.json)
