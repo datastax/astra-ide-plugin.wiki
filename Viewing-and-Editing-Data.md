@@ -35,8 +35,18 @@ Note: Although the pointer will not change from the text cursor it will open the
 
 Below all of the parts of the Edit Document window are labeled. A description of those labels follows:
 
-1. 
-
+1. Entity Breadcrumb: Shows what is being viewed in the window
+> a) Database
+> b) Keyspace
+> c) Collection
+> d) Document
+> The document currently being edited. Hovering over this field will display the full document name.
+2. Update Remote Doc Button
+> Pushes the current changes on the document to the cloud. This button is greyed out if the plugin detects there are no changes to the document.
+3. Refresh Document Button
+> Fetches the document from the cloud and overwrites the edit window with those contents.
+4. Edit Document Tab
+> Unique tab for editing this document. Can only be opened once per IDE window.
 [[images/doc_edit_arrows.png]]
 
 The following pictures show a document being edited and the collection searched. This demonstrates both how to edit a single document, as well as an example where clause search. 
@@ -46,13 +56,21 @@ The following pictures show a document being edited and the collection searched.
 [[images/doc_edit_5.png]]
 
 ## Table Viewing
+Viewing a table is similar to browsing a collection. Additionally all the toolbar buttons/fields are the same. For help with this toolbar see the above section for the collection toolbar.
+
+NOTE: As of writing this doc, opening a table from the right click context menu will lock the IDE. However, like collections, tables can also be opened by double clicking them. 
+
+Another difference is that tables need specific queries or the addition of an index to properly filter with a where clause query. [Click this link](https://github.com/datastax/astra-ide-plugin/wiki/Getting-Started#adding-an-index-to-the-sample-table) for the section on that topic.
 [[images/view_table_1a.png]]
 [[images/view_table_2.png]]
 [[images/view_table_3.png]]
 [[images/view_table_4.png]]
+
+The error given with no index and an unrestricted query.
+
 [[images/view_table_5.png]]
 
-See Create Index section to achieve next screenshot.
+After adding an index.
 
 [[images/view_table_6.png]]
 
