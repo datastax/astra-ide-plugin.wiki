@@ -74,7 +74,6 @@ After adding an index.
 
 [[images/view_table_6.png]]
 
-
 ## Table Editing
 
 [[images/edit_table_1.png]]
