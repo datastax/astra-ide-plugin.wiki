@@ -4,7 +4,7 @@ To browse a document collection either double click on the collection, or right 
 [[images/doc_browse_1.png]]
 [[images/doc_browse_2.png]]
 
-Below all of the parts of the Browse Collection window are labeled. A description of those labels follows:
+Below all of the parts of the Browse Collection (And View Table) window are labeled. A description of those labels follows:
 
 1. Entity Breadcrumb: Shows what is being viewed in the window
 > a) Database
@@ -33,7 +33,13 @@ To edit a document, click the edit button on the first line of the desired docum
 Note: Although the pointer will not change from the text cursor it will open the document in the Document Editor window. Like other entities, a document can only be open once per IDE window. Thus, if the document is reopened (while already open) the IDE will focus that window, however the most recent version of the document will not be loaded. If the most recent version of the document is desired, select the refresh button.
 [[images/doc_edit_1.png]]
 
-The following pictures show a document being edited and the collection searched. This demonstrates both how to edit a single document, as well as an example Where search clause. 
+Below all of the parts of the Edit Document window are labeled. A description of those labels follows:
+
+1. 
+
+[[images/doc_edit_arrows.png]]
+
+The following pictures show a document being edited and the collection searched. This demonstrates both how to edit a single document, as well as an example where clause search. 
 [[images/doc_edit_2.png]]
 [[images/doc_edit_3.png]]
 [[images/doc_edit_4.png]]
