@@ -13,7 +13,7 @@
 [[images/doc_edit_5.png]]
 
 ## Table Viewing
-[[images/view_table_1.png]]
+[[images/view_table_1a.png]]
 [[images/view_table_2.png]]
 [[images/view_table_3.png]]
 [[images/view_table_4.png]]
