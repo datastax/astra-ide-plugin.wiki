@@ -1,7 +1,15 @@
 ## Document Browsing
+To browse a document collection either double click on the collection, or right click it and select Browse Collection in the Astra Explorer. The collection will open in a new window with a toolbar for browsing through the documents.
+
 [[images/doc_browse_1.png]]
 [[images/doc_browse_2.png]]
-[[images/doc_browse_3.png]]
+
+Below all of the parts of the Browse Collection window are labeled. A description of those labels follows:
+
+1. Entity Breadcrumb: 
+> a) 
+
+[[images/doc_browse_arrows.png]]
 [[images/doc_browse_4.png]]
 [[images/doc_browse_5.png]]
 
