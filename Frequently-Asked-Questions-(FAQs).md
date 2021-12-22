@@ -15,4 +15,4 @@ To read about Document/Table CRUD see the appropriate subsections in the [Viewin
 ## What does this error message mean?
 
 ## Why can't I do every/all operations?
-Unfortunately not every operation possible with the Astra REST API is possible with the plugin. In the future it should be possible to implement every operation from the API within the plugin's GUI. To see an outline of the future features please see the [Road Map section.](https://github.com/datastax/astra-ide-plugin/wiki/Road-Map).
+Unfortunately not every operation possible with the Astra REST API is possible with the plugin. In the future it should be possible to implement every operation from the API within the plugin's GUI. To view an outline of these features please see the [Road Map section.](https://github.com/datastax/astra-ide-plugin/wiki/Road-Map).
