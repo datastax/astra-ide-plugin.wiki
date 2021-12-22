@@ -138,10 +138,15 @@ Finally, select your collection from the Astra Explorer. If you do not see your 
 [Link to mock data](https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/mock_data.json)
 
 ## Adding an index to the sample table
+To add an index first open the DataStax Astra dashboard, then select the desired DB and selected Connect from the tabs in the main view.
 [[images/create_index_1.png]]
 [[images/create_index_2.png]]
+
+Scroll down and browse to the link under the Launching Swagger UI section.
 [[images/create_index_3.png]]
+Once on the swagger API page find the Add Index entry.
 [[images/create_index_4.png]]
+Select try it out and enter your current auth token, the keyspace and table name in the corresponding fields. Then type name of the column you would like to be indexed and add a name for the index in JSON format as seen below. Finally press Execute and confirm a "success": true response.
 [[images/create_index_5.png]]
 [[images/create_index_6.png]]
 [[images/create_index_7.png]]
