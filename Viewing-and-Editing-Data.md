@@ -75,7 +75,13 @@ After adding an index.
 [[images/view_table_6.png]]
 
 ## Table Editing
+Editing a table can be done anytime a table is being browsed. 
+1. Click the cell.
+2. Type in a new value.
+3a. Press enter to apply the new value.
+3b. Press escape to exit editing and return to the old value.
 
+If you are unsure the value changed either change pages, or close and reopen the table to get the latest values.
 [[images/edit_table_1.png]]
 [[images/edit_table_2.png]]
 [[images/edit_table_3.png]]
