@@ -146,7 +146,7 @@ Scroll down and browse to the link under the Launching Swagger UI section.
 [[images/create_index_3.png]]
 Once on the swagger API page find the Add Index entry.
 [[images/create_index_4.png]]
-Select try it out and enter your current auth token, the keyspace and table name in the corresponding fields. Then type name of the column you would like to be indexed and add a name for the index in JSON format as seen below. Finally press Execute and confirm a "success": true response.
+Select 'Try it out' and enter your current auth token, the keyspace and table name in the corresponding fields. Then type name of the column you would like to be indexed and add a name for the index in JSON format as seen below. Finally press Execute and confirm a "success": true response.
 [[images/create_index_5.png]]
 [[images/create_index_6.png]]
 [[images/create_index_7.png]]
