@@ -1,6 +1,6 @@
 ## How do I get started?
 
-To get started follow the steps in the [Getting Started page here.](https://github.com/datastax/astra-ide-plugin/wiki/Getting-Started). To use the plugin you will need:
+To get started follow the steps in the [Getting Started page here](https://github.com/datastax/astra-ide-plugin/wiki/Getting-Started). To use the plugin you will need:
 1. A JetBrains IDE
 2. The latest Plugin downloaded from the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer)
 3. An active DataStax account
