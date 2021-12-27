@@ -88,6 +88,7 @@ _High Priority/Features:_
 
 _Low Priority/Enhancements:_
 <ul>
+ <li>Ability for user define collection browse size (docs)
  <li>Save documents/collections as JSON
  <ul>
   <li>Button on toolbar when browsing
