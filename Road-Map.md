@@ -1,6 +1,7 @@
 This lists features with various priorities that can expand the capabilities of the plugin. Although effort was given to foresee the needs of users, items may not be properly prioritized (or even listed). If you use this plugin and desire a feature please leave a note in the Desired Features section at the bottom of this page.
 
 ## Config File:
+
 _High Priority/Features:_
 <ul>
 <li>Generate Token
@@ -26,6 +27,7 @@ _Low Priority/Enhancements:_
 </ui>
 
 ## DevOps API/Database Level:
+
 _High Priority/Features:_
 <ul>
 <li>Copy Database ID from right click context menu
@@ -46,9 +48,68 @@ _Low Priority/Enhancements:_
 
 ## StarGate Table API/Entity Level:
 
+_High Priority/Features:_
+<ul>
+<li>Copy Database ID from right click context menu
+<li>Require full database name (or delete in all caps) to delete a database
+</ul>
+
+_Low Priority/Enhancements:_
+<ul>
+<li>Flags on selections for DB choice in Create Database popup form
+<li>Copy Database ID from right on toolbar in table/collection view/edit windows.
+<li>Revoke token popup from astra setting or profile dropdown
+<ul>
+<li>Allow revoking a toke that was accidently shared
+</ui>
+<li>Private endpoints?
+</ui>
+
+
 ## StarGate Doc API/Entity Level:
 
+_High Priority/Features:_
+<ul>
+<li>Copy Database ID from right click context menu
+<li>Require full database name (or delete in all caps) to delete a database
+</ul>
+
+_Low Priority/Enhancements:_
+<ul>
+<li>Flags on selections for DB choice in Create Database popup form
+<li>Copy Database ID from right on toolbar in table/collection view/edit windows.
+<li>Revoke token popup from astra setting or profile dropdown
+<ul>
+<li>Allow revoking a toke that was accidently shared
+</ui>
+<li>Private endpoints?
+</ui>
+
+
 ## Other Features:
+
+<ul>
+<li>Persistent settings to save:
+<ul>
+<li>Add ability to Change config file location
+<li>Most recently used tokens
+<li>Table view/editing settings
+<ul>
+<li>Ability to set color schemes for cells.
+<li>Line, background, etc
+<li>Ability to enable or disable lock icon on read-only cells
+</ul>
+<li>Recent where queries
+<ul>
+<li>They somewhat save but can be lost since not specifically saved to user profile
+</ul>
+<li>Page sizes
+<ul>
+<li>Doc browse page size selection (and custom size)
+<li>Table browse row count selection (and custom size)
+</ul>
+</ul>
+<ul>
 
 
 ## Desired Features:
