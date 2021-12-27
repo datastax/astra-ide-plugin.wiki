@@ -4,17 +4,16 @@ This lists features with various priorities that can expand the capabilities of 
 
 _High Priority/Features:_
 <ul>
-<li>Generate Token
-<ul>
-<li>Create token for any role (lower than the current level authorization)
-<li>Provide field for naming token 
-<ul>
-<li>Read file and check for token of same name. If file has error alert that there might be a similarly named profile
-</ul>
-<li>Insert as a new line at end of the file
-<li>Can use devops api for this after initial token generation? 
-</ul>
-</ul>
+ <li>Generate Token
+ <ul>
+  <li>Create token for any role (lower than the current level authorization)
+  <li>Provide field for naming token 
+  <ul>
+   <li>Read file and check for token of same name. If file has error alert that there might be a similarly named profile
+  </ul>
+  <li>Insert as a new line at end of the file
+  <li>Can use devops api for this after initial token generation? 
+ </ul>
 </ul>
 
 _Low Priority/Enhancements:_
@@ -31,19 +30,19 @@ _Low Priority/Enhancements:_
 
 _High Priority/Features:_
 <ul>
-<li>Copy Database ID from right click context menu
-<li>Require full database name (or delete in all caps) to delete a database
+ <li>Copy Database ID from right click context menu
+ <li>Require full database name (or delete in all caps) to delete a database
 </ul>
 
 _Low Priority/Enhancements:_
 <ul>
-<li>Flags on selections for DB choice in Create Database popup form
-<li>Copy Database ID from right on toolbar in table/collection view/edit windows.
-<li>Revoke token popup from astra setting or profile dropdown
-<ul>
-<li>Allow revoking a toke that was accidently shared
-</ul>
-<li>Private endpoints?
+ <li>Flags on selections for DB choice in Create Database popup form
+ <li>Copy Database ID from right on toolbar in table/collection view/edit windows.
+ <li>Revoke token popup from astra setting or profile dropdown
+ <ul>
+  <li>Allow revoking a toke that was accidently shared
+ </ul>
+ <li>Private endpoints?
 </ul>
 
 
