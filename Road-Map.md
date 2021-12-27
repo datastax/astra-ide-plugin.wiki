@@ -24,9 +24,8 @@ _Low Priority/Enhancements:_
 <li>Possibly put other settings in this file 
 <ul>
 <li> Most likely these will end up implemented with the JetBrains persistent settings interface
-</ui>
-
-</ui>
+</ul>
+</ul>
 
 ## DevOps API/Database Level:
 
