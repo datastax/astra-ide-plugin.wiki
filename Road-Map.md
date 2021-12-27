@@ -109,6 +109,7 @@ _Low Priority/Enhancements:_
    <li>Doc browse page size selection (and custom size)
    <li>Table browse row count selection (and custom size)
   </ul>
+ </ul>
  <li>Create cohesive service for tacking available endpoints
  <ul>
   <li>allowing other components to subscribe to this updated listing 
