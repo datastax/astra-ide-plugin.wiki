@@ -2,13 +2,15 @@ This lists features with various priorities that can expand the capabilities of 
 
 ## Config File:
 
-* Generate Token
-** Create token for any role (lower than the current level authorization)
-**	Provide field for naming token 
-***	Read file and check for token of same name. If file has error alert that there might be a similarly named profile
-**	Insert as a new line at end of the file
-**	Can use devops api for this after initial token generation? 
-
+<ul> Generate Token
+<li> Create token for any role (lower than the current level authorization)
+<li>	Provide field for naming token 
+<ul>
+<li>	Read file and check for token of same name. If file has error alert that there might be a similarly named profile
+</ul>
+<li>	Insert as a new line at end of the file
+<li>	Can use devops api for this after initial token generation? 
+</ul>
 
 ## DevOps API/Database Level:
 
