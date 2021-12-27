@@ -71,21 +71,26 @@ _Low Priority/Enhancements:_
 
 _High Priority/Features:_
 <ul>
-<li>Copy Database ID from right click context menu
-<li>Require full database name (or delete in all caps) to delete a database
+<li>Where query builder for searching collections
+<li>Delete a collection from a keyspace context menu
 </ul>
 
 _Low Priority/Enhancements:_
 <ul>
-<li>Flags on selections for DB choice in Create Database popup form
-<li>Copy Database ID from right on toolbar in table/collection view/edit windows.
-<li>Revoke token popup from astra setting or profile dropdown
-<ul>
-<li>Allow revoking a toke that was accidently shared
+ <li>Save documents/collections as JSON
+ <ul>
+  <li>Button on toolbar when browsing
+ </ul>
+ <li>Insert document from right click context on a collection
+ <ul>
+  <li>Opens a blank json editor with three lines: open bracket, newline, closed bracket on a new line
+ </ul>
+ <li>Remove/Delete document button, (near the edit document button)
+ <li>Change mouse cursor when hovering over the edit document button/link
+ <ul>
+  <li>Change text (underline or change color) when hovering
+ </ul>
 </ul>
-<li>Private endpoints?
-</ul>
-
 
 ## Other Features:
 
