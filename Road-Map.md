@@ -58,6 +58,7 @@ _High Priority/Features:_
  <ul>
   <li>Have a window with a growable column builder
   <li>Import a CSV
+ </ul>
  <li>Add a row to a table
  <li>Remove a row from a table
  <li>Add a new column to a table
@@ -81,8 +82,8 @@ _Low Priority/Enhancements:_
 
 _High Priority/Features:_
 <ul>
-<li>Where query builder for searching collections
-<li>Delete a collection from a keyspace context menu
+ <li>Where query builder for searching collections
+ <li>Delete a collection from a keyspace context menu
 </ul>
 
 _Low Priority/Enhancements:_
