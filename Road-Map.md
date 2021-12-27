@@ -90,28 +90,26 @@ _Low Priority/Enhancements:_
 ## Other Features:
 
 <ul>
-<li>Persistent settings to save:
-<ul>
-<li>Add ability to Change config file location
-<li>Most recently used tokens
-<li>Table view/editing settings
-<ul>
-<li>Ability to set color schemes for cells.
-<li>Line, background, etc
-<li>Ability to enable or disable lock icon on read-only cells
+ <li>Persistent settings to save:
+ <ul>
+  <li>Add ability to Change config file location
+  <li>Most recently used tokens
+  <li>Table view/editing settings
+  <ul>
+   <li>Ability to set color schemes for cells.
+   <li>Line, background, etc
+   <li>Ability to enable or disable lock icon on read-only cells
+  </ul>
+  <li>Recent where queries
+  <ul>
+   <li>They somewhat save but can be lost since not specifically saved to user profile
+  </ul>
+  <li>Page sizes
+  <ul>
+   <li>Doc browse page size selection (and custom size)
+   <li>Table browse row count selection (and custom size)
+  </ul>
 </ul>
-<li>Recent where queries
-<ul>
-<li>They somewhat save but can be lost since not specifically saved to user profile
-</ul>
-<li>Page sizes
-<ul>
-<li>Doc browse page size selection (and custom size)
-<li>Table browse row count selection (and custom size)
-</ul>
-</ul>
-<ul>
-
 
 ## Desired Features:
 1. My most desired feature is a more complete token generation process.
