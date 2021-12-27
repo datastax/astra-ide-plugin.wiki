@@ -1,4 +1,4 @@
-This lists features with various priorities that can expand the capabilities of the plugin. Although effort was given to foresee the needs of users, items may not be properly prioritized (or even listed). If you use this plugin and desire a feature please leave a note in the Desired Features section at the bottom of this page.
+This lists features with various priorities that can expand the capabilities of the plugin. Although effort was given to foresee the needs of users, items may not be properly prioritized (or even listed). If you use this plugin and desire a feature please leave a note in the [Desired Features](https://github.com/datastax/astra-ide-plugin/wiki/Road-Map/#desired-features) section at the bottom of this page.
 
 ## Config File:
 
