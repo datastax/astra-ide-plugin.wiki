@@ -51,21 +51,32 @@ _Low Priority/Enhancements:_
 
 _High Priority/Features:_
 <ul>
-<li>Copy Database ID from right click context menu
-<li>Require full database name (or delete in all caps) to delete a database
+ <li>Where query builder for searching tables
+ <li>Delete keyspace from right click context menu
+ <li>Edit a table with rows using composite keys
+ <li>Create an index for a column in a table
+ <li>Create a table
+ <ul>
+  <li>Have a window with a growable column builder
+  <li>Import a CSV
+ <li>Add a row to a table
+ <li>Remove a row from a table
+ <li>Add a new column to a table
+ <li>Delete a column from a table
+ <li>Delete a table from a keyspace
 </ul>
 
 _Low Priority/Enhancements:_
 <ul>
-<li>Flags on selections for DB choice in Create Database popup form
-<li>Copy Database ID from right on toolbar in table/collection view/edit windows.
-<li>Revoke token popup from astra setting or profile dropdown
-<ul>
-<li>Allow revoking a toke that was accidently shared
+ <li>Save table as a CSV file
+ <li>View column types (hover or right click context)
+ <li>Ability for user define table view size (rows)
+ <ul>
+  <li>Save the user defined size number in persistent settings
+ </ul>
+ <li>Select multiple rows/columns to create a new table from
+ <li>Create empty from column definitions in a CSV
 </ul>
-<li>Private endpoints?
-</ul>
-
 
 ## StarGate Doc API/Entity Level:
 
