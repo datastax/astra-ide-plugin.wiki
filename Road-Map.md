@@ -22,8 +22,9 @@ _Low Priority/Enhancements:_
 <li>If new token is created ask to set/make this the active token
 <li>Possibly put other settings in this file 
 <ul>
-<li>Most likely these will end up implemented with the JetBrains persistent settings interface
+<li> Most likely these will end up implemented with the JetBrains persistent settings interface
 </ui>
+
 </ui>
 
 ## DevOps API/Database Level:
