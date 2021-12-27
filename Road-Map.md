@@ -109,6 +109,13 @@ _Low Priority/Enhancements:_
    <li>Doc browse page size selection (and custom size)
    <li>Table browse row count selection (and custom size)
   </ul>
+ <li>Create cohesive service for tacking available endpoints
+ <ul>
+  <li>allowing other components to subscribe to this updated listing 
+ </ul>
+ <li>CQL Console/CLI in a toolwindow
+ <li>Other GraphQL integrations
+ <li>Detailed information window/popup on DB’s, their costs, and usage stats
 </ul>
 
 ## Desired Features:
