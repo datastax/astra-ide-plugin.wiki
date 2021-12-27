@@ -1,6 +1,6 @@
 This lists features with various priorities that can expand the capabilities of the plugin. Although effort was given to foresee the needs of users, items may not be properly prioritized (or even listed). If you use this plugin and desire a feature please leave a note in the [Desired Features](https://github.com/datastax/astra-ide-plugin/wiki/Road-Map/#desired-features) section at the bottom of this page.
 
-## Config File:
+## Config File
 
 _High Priority/Features:_
 <ul>
@@ -26,7 +26,7 @@ _Low Priority/Enhancements:_
 </ul>
 </ul>
 
-## DevOps API/Database Level:
+## DevOps API/Database Level
 
 _High Priority/Features:_
 <ul>
@@ -46,7 +46,7 @@ _Low Priority/Enhancements:_
 </ul>
 
 
-## StarGate Table API/Entity Level:
+## StarGate Table API/Entity Level
 
 _High Priority/Features:_
 <ul>
@@ -78,7 +78,7 @@ _Low Priority/Enhancements:_
  <li>Create empty from column definitions in a CSV
 </ul>
 
-## StarGate Doc API/Entity Level:
+## StarGate Doc API/Entity Level
 
 _High Priority/Features:_
 <ul>
@@ -103,7 +103,7 @@ _Low Priority/Enhancements:_
  </ul>
 </ul>
 
-## Other Features:
+## Other Features
 
 <ul>
  <li>Persistent settings to save:
@@ -135,7 +135,7 @@ _Low Priority/Enhancements:_
  <li>Detailed information window/popup on DB’s, their costs, and usage stats
 </ul>
 
-## Desired Features:
+## Desired Features
 1. My most desired feature is a more complete token generation process.
 -mforrest20
 
