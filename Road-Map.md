@@ -26,6 +26,23 @@ _Low Priority/Enhancements:_
 </ui>
 
 ## DevOps API/Database Level:
+_High Priority/Features:_
+<ul>
+<li>Copy Database ID from right click context menu
+<li>Require full database name (or delete in all caps) to delete a database
+</ul>
+
+_Low Priority/Enhancements:_
+<ul>
+<li>Flags on selections for DB choice in Create Database popup form
+<li>Copy Database ID from right on toolbar in table/collection view/edit windows.
+<li>Revoke token popup from astra setting or profile dropdown
+<ul>
+<li>Allow revoking a toke that was accidently shared
+</ui>
+<li>Private endpoints?
+</ui>
+
 
 ## StarGate Table API/Entity Level:
 
