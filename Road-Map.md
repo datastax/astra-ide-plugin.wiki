@@ -42,9 +42,9 @@ _Low Priority/Enhancements:_
 <li>Revoke token popup from astra setting or profile dropdown
 <ul>
 <li>Allow revoking a toke that was accidently shared
-</ui>
+</ul>
 <li>Private endpoints?
-</ui>
+</ul>
 
 
 ## StarGate Table API/Entity Level:
@@ -62,9 +62,9 @@ _Low Priority/Enhancements:_
 <li>Revoke token popup from astra setting or profile dropdown
 <ul>
 <li>Allow revoking a toke that was accidently shared
-</ui>
+</ul>
 <li>Private endpoints?
-</ui>
+</ul>
 
 
 ## StarGate Doc API/Entity Level:
@@ -82,9 +82,9 @@ _Low Priority/Enhancements:_
 <li>Revoke token popup from astra setting or profile dropdown
 <ul>
 <li>Allow revoking a toke that was accidently shared
-</ui>
+</ul>
 <li>Private endpoints?
-</ui>
+</ul>
 
 
 ## Other Features:
