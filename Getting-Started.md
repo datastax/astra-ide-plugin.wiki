@@ -118,14 +118,15 @@ To add JSON data into a DB you must first create a collection for inserting docu
 [[images/load_data_b2.png]]
 [[images/load_data_b3.png]]
 
-Next create a scratch file and select JSON. Then select the DB, Keyspace, and collection you created in the previous step.
+Next create a scratch file and select JSON. Then select the DB, Keyspace, and collection you created in the previous step. NOTE: The JSON data must be formatted as an array of JSON objects to be inserted into the collection.
+
 [[images/load_data_b4.png]]
 [[images/load_data_b5.png]]
 [[images/load_data_b6.png]]
 [[images/load_data_b7.png]]
 [[images/load_data_b8.png]]
 
-Copy and paste the data from the Sample JSON Data file below, select Insert Documents in the toolbar, and wait for the confirmation notification.
+Copy and paste the data from the Sample JSON Data file below (note the format), select Insert Documents in the toolbar, and wait for the confirmation notification. 
 [[images/load_data_b9.png]]
 [[images/load_data_b10.png]]
 [[images/load_data_b11.png]]
