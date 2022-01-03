@@ -8,6 +8,7 @@ This documentation serves as a guide and reference for using Astra DB in JetBrai
 <ol> 
 <li> [[Getting Started|Getting-Started]]
 <ol>
+<li> [[Installation | Getting-Started#installation]]
 <li> [[Register | Getting-Started#register]]
 <li> [[Login and Generate Token | Getting-Started#login-and-generate-token]]
 <li> [[Creating Other Tokens| Getting-Started#creating-other-tokens]]
