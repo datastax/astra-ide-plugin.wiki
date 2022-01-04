@@ -14,7 +14,7 @@ This documentation serves as a guide and reference for using Astra DB in JetBrai
 <li> [[Astra Config File| Getting-Started#astra-config-file]]
 <li> [[Adding Sample Table Data| Getting-Started#adding-sample-table-data]]
 <li> [[Adding Sample Doccuments| Getting-Started#adding-sample-json-data]]
-<li> [[Mock JSON Data| Getting-Started#mock-json-data]] [Link](google.com)
+<li> [[Mock JSON Data| Getting-Started#mock-json-data]]
 <li> [[Adding an Index| Getting-Started#adding-an-index-to-the-sample-table]]
 </ol>
 <li> [[Astra Explorer View|Astra Explorer View]]
