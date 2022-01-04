@@ -147,7 +147,7 @@ Finally, select your collection from the Astra Explorer. If you do not see your 
 [[images/load_data_b12.png]]
 [[images/load_data_b13.png]]
 
-## Sample JSON Data
+## Mock JSON Data
 [Link to mock data](https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/mock_data.json)
 
 ## Adding an index to the sample table
