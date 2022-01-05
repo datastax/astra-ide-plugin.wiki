@@ -1,8 +1,9 @@
 ## Installation
 
 ### Using IDE built-in plugin system:
-  
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "intellij-plugin-template"</kbd> >
+  Follow the steps be
+
+  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "DataStax Astra "</kbd> >
   <kbd>Install Plugin</kbd>
 
 [[images/settings_install.png]]
@@ -14,6 +15,8 @@
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
   
 [[images/side_load.png]]
+### JetBrains Marketplace
+The plugin can also be found on the JetBrains Marketplace([link](https://plugins.jetbrains.com/))
 
 ## Register
 Before using the plugin you must create an account by registering on the DataStax website. ([Registration Link](https://astra.datastax.com/register))
