@@ -1,4 +1,4 @@
-First clone the repo using git into some directory (Figure 1) and open the project in IntelliJ (Figure 2). Because this is a Gradle project, all the dependencies should be downloaded when IDE loads the project. It is finished loading when the background processes are complete and the "Gradle sync finished" displays in the IDE as seen below (Figure 3). Next select the following option from the Gradle window:
+First clone the repo using git into some directory (Figure 1) and open the project in IntelliJ (Figure 2). Because this is a Gradle project, all the dependencies should be downloaded when the IDE loads the project. It is finished loading when the background processes are complete and the "Gradle sync finished" displays in the IDE as seen below (Figure 3). Next select the following option from the Gradle window:
 
 <kbd>astra-intellij-plugin</kbd> > <kbd>Tasks</kbd> > <kbd>intellij</kbd> > <kbd>buildPlugin</kbd> > <kbd>Run</kbd> 
 
