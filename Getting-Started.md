@@ -12,8 +12,9 @@
 ### Manually
 
   Download the [latest release](https://github.com/datastax/astra-ide-plugin/releases) and install it manually using
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
+  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install Plugin from Disk...</kbd>
   
+(Note: [[Read Building the Plugin|Building the Plugin]] for help with building from the source)
 [[images/side_load.png]]
 
 ### JetBrains Marketplace
