@@ -137,7 +137,7 @@ _Low Priority/Enhancements:_
 </ul>
 
 ## Desired Features
-1. My most desired feature is a more complete token generation process.
+1. A more complete token generation process.
 -mforrest20
 
 2. 
