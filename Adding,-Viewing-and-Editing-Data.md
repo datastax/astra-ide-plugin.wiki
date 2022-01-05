@@ -51,9 +51,9 @@ Below all of the parts of the Browse Collection (And View Table) window are labe
 [[images/doc_browse_5.png]]
 
 ## Document Editing
-To edit a document, click the edit button on the first line of the desired document. (The button appear three times in the picture below on rows 2, 15, and 28)
+To edit a document, click the edit button on the first line of the desired document. (The button appear three times in the picture below on rows 2, 15, and 28) Note: Although the pointer will not change from the text cursor it will open the document in the Document Editor window. 
 
-Note: Although the pointer will not change from the text cursor it will open the document in the Document Editor window. Like other entities, a document can only be open once per IDE window. Thus, if the document is reopened (while already open) the IDE will focus that window, however the most recent version of the document will not be loaded. If the most recent version of the document is desired, select the refresh button.
+Like other entities, a document can only be open once per IDE window. Thus, if the document is reopened (while already open) the IDE will focus that window, however the most recent version of the document will not be loaded. If the most recent version of the document is desired, select the refresh button.
 [[images/doc_edit_1.png]]
 
 Below all of the parts of the Edit Document window are labeled. A description of those labels follows:
