@@ -5,7 +5,7 @@ To get started follow the steps in the [Getting Started page here](https://githu
 2. The latest Plugin downloaded from the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer)
 3. An active DataStax account
 4. A token, (Or follow the guide mentioned above)
-5. Data to view and play with. (See [Adding JSON Data](https://github.com/datastax/astra-ide-plugin/wiki/Adding%2C-Viewing-and-Editing-Data#adding-sample-json-data and [Adding Table Data](https://github.com/datastax/astra-ide-plugin/wiki/Adding,-Viewing-and-Editing-Data#adding-sample-table-data)) )
+5. Data to view and play with. (See [Adding JSON Data](https://github.com/datastax/astra-ide-plugin/wiki/Adding%2C-Viewing-and-Editing-Data#adding-sample-json-data) and [Adding Table Data](https://github.com/datastax/astra-ide-plugin/wiki/Adding,-Viewing-and-Editing-Data#adding-sample-table-data)) )
 
 ## How do I perform CRUD operations on data?
 To read about Database/Keyspace CRUD see the [Database Operations](https://github.com/datastax/astra-ide-plugin/wiki/Astra-Explorer-View) subsection of Astra Explorer View
