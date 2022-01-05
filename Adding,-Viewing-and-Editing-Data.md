@@ -90,7 +90,7 @@ Then select the DB you you would like to use, and select Load Data in the upper 
 [[images/load_data_a3.png]]
 
 You can drop a CSV in the upload area or use mock table data provided by DataStax, we will do the second:
-[[images/load_data_a4.png]]]
+[[images/load_data_a4.png]]
 
 If you want to use a different name for the table do it here, then scroll down to the bottom. 
 [[images/load_data_a5.png]]
