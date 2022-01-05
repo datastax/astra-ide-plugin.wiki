@@ -1,6 +1,6 @@
 ## Plugin Control
 The tool window seen on the left side of the IDE (in the picture below) is the Astra Explorer Tool Window. We will call this the Explorer View because it allows you to view and explore DB's, their keyspaces, and the tables/collections in them. To expand DBs and their keyspaces either click the down arrow, or double click it.
-[[images/load_data_b3.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/load_data_b3.png" style="height: 900px" />
 
 Below all of the parts of the Explorer View are labeled. A description of those labels follows:
 
@@ -21,7 +21,7 @@ NOTE: Any open tables or collections are NOT reloaded with this button.
 
 > b) Dash: Minimize button, hides the Astra Explorer View.
 
-[[images/astra_explorer_arrows.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/astra_explorer_arrows.png" style="height: 900px" />
 
 ## Database Operations
 It should be noted that all database operations are asynchronous and may take time to be fulfilled. Thus a created DB may not appear instantly, and a deleted DB will take time to be removed. While DataStax provides markers for indicating the status of a DB, it does not have indicators for the status of entities contained therein. This means that newly created entities may not appear immediately in the Astra Explorer View and it may need to be refreshed multiple times over a period of time until the server (specifically the responding Casandra node) has a live copy of newly created entities.
@@ -29,34 +29,34 @@ It should be noted that all database operations are asynchronous and may take ti
 ### Create a Database
 Creating a database is accomplished by right clicking on Databases in the Astra Explorer View. Each option in the popup window must be filled in order to successfully create a database. 
 
-[[images/create_db_1.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/create_db_1.png" style="height: 900px" />
 
-[[images/create_db_2.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/create_db_2.png" style="height: 900px" />
 
-[[images/create_db_3.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/create_db_3.png" style="height: 900px" />
 
-[[images/create_db_4.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/create_db_4.png" style="height: 900px" />
 
 ### Delete a Database
 To delete a database right click it in the Astra Explorer View and select Delete Database. Then select OK to delete the database.
 
-[[images/delete_db_1.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/delete_db_1.png" style="height: 900px" />
 
-[[images/delete_db_2.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/delete_db_2.png" style="height: 900px" />
 
-[[images/delete_db_3.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/delete_db_3.png" style="height: 900px" />
 
 NOTE: If a DB shows a status message then users are unable to delete the DB or create a keyspace in it until the status changes to active.
 
-[[images/db_terminating_delete.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/db_terminating_delete.png" style="height: 900px" />
 ### Create a Keyspace
 Creating a keyspace is accomplished by right clicking on the desired DB in the Astra Explorer View and selecting Create Keyspace. Then type a unique name for the keyspace and click Create.
 
-[[images/create_keyspace_1.png]]
-[[images/create_keyspace_2.png]]
-[[images/create_keyspace_3.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/create_keyspace_1.png" style="height: 900px" />
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/create_keyspace_2.png" style="height: 900px" />
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/create_keyspace_3.png" style="height: 900px" />
 
 ### Delete a Keyspace
 As of the writing of this doc, the Delete Keyspace selection does NOT function, and it will throw an error. However, it is on the roadmap and it can be found by right clicking a keyspace in the Astra Explorer View.
 
-[[images/delete_keyspace_error.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/delete_keyspace_error.png" style="height: 900px" />
