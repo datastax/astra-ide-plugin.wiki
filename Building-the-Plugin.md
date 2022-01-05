@@ -4,6 +4,8 @@ First clone the repo using git into some directory (Figure 1) and open the proje
 
 Wait for the "Build Success" message to print in the Run tool window console (Figure 4), then manually install the plugin build zip from the build folder in the project directory (Figure 5).
 
+<kbd>astra-ide-plugin</kbd> > <kbd>build</kbd> > <kbd>distributions</kbd> > <kbd>DataStax Astra for JetBrains-[version].zip</kbd> > 
+
 **Figure 1:**
 [[images/git_clone.png]]
 
