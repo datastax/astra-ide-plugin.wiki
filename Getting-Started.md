@@ -6,7 +6,7 @@
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "DataStax Astra DB Explorer"</kbd> >
   <kbd>Install Plugin</kbd>
 
-<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/settings_install.png" max-width: "100%" height: "auto" />
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/settings_install.png" style="max-width: 100% />
 <img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/settings_install_restart.png" width="1440px" height="900px" />
   
 ### Manually
