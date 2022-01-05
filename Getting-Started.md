@@ -4,11 +4,16 @@
   
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "intellij-plugin-template"</kbd> >
   <kbd>Install Plugin</kbd>
+
+[[images/settings_install.png]]
+[[images/settings_restart.png]]
   
 - Manually:
 
   Download the [latest release](https://github.com/datastax/astra-ide-plugin/releases) and install it manually using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
+  
+[[images/side_load.png]]
 
 ## Register
 Before using the plugin you must create an account by registering on the DataStax website. ([Registration Link](https://astra.datastax.com/register))
