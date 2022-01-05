@@ -1,6 +1,6 @@
 ## Installation
 
-### Using IDE built-in plugin system:
+### Using IDE built-in plugin system
   Follow the steps below, then select restart.
 
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "DataStax Astra DB Explorer"</kbd> >
@@ -9,7 +9,7 @@
 [[images/settings_install.png]]
 [[images/settings_install_restart.png]]
   
-### Manually:
+### Manually
 
   Download the [latest release](https://github.com/datastax/astra-ide-plugin/releases) and install it manually using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
