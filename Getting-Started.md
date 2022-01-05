@@ -14,7 +14,7 @@
   Download the [latest release](https://github.com/datastax/astra-ide-plugin/releases) and install it manually using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
   
-[[images/side_load.png]]'
+[[images/side_load.png]]
 
 ### JetBrains Marketplace
 The plugin can also be found on the JetBrains Marketplace by searching DataStax Astra DB Explorer or [clicking this link](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer).
