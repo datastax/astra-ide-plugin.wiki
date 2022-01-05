@@ -2,7 +2,7 @@ First clone the repo using git into some directory (Figure 1) and open the proje
 
 <kbd>astra-intellij-plugin</kbd> > <kbd>Tasks</kbd> > <kbd>intellij</kbd> > <kbd>buildPlugin</kbd> > <kbd>Run</kbd> 
 
-Wait for the "Build Success" message to print in the Run tool window console (Figure 4), then manually install the build zip from the build folder in the project directory (Figure 5).
+Wait for the "Build Success" message to print in the Run tool window console (Figure 4), then manually install the plugin build zip from the build folder in the project directory (Figure 5).
 
 **Figure 1:**
 [[images/git_clone.png]]
