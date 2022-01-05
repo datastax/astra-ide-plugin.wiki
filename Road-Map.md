@@ -109,7 +109,7 @@ _Low Priority/Enhancements:_
 <ul>
  <li>Persistent settings to save:
  <ul>
-  <li>Add ability to Change config file location
+  <li>Config file location
   <li>Most recently used tokens
   <li>Table view/editing settings
   <ul>
