@@ -23,14 +23,14 @@ This documentation serves as a guide and reference for using Astra DB in JetBrai
 </ol>
 <li> [[Adding, Viewing and Editing Data|Adding, Viewing and Editing Data]]
 <ol>
-<li> [[Adding Sample Documents| Adding,Viewing-and-Editing-Data#adding-sample-json-data]]
-<li> [[Document Browsing| Adding,Viewing-and-Editing-Data#document-browsing ]]
-<li> [[Document Editing| Adding,Viewing-and-Editing-Data#document-editing ]]
-<li> [[Adding Sample Table Data| Adding,Viewing-and-Editing-Data#adding-sample-table-data]]
-<li> [[Adding an Index| Adding,Viewing-and-Editing-Data#adding-an-index-to-the-sample-table]]
-<li> [[Table Viewing| Adding,Viewing-and-Editing-Data#table-viewing ]]
-<li> [[Table Editing| Adding,Viewing-and-Editing-Data#table-editing ]]
-<li> [[Mock JSON Data| Adding,Viewing-and-Editing-Data#mock-json-data]]
+<li> [[Adding Sample Documents| Adding, Viewing and Editing Data#adding-sample-json-data]]
+<li> [[Document Browsing| Adding, Viewing and Editing Data#document-browsing ]]
+<li> [[Document Editing| Adding, Viewing and Editing Data#document-editing ]]
+<li> [[Adding Sample Table Data| Adding, Viewing and Editing Data#adding-sample-table-data]]
+<li> [[Adding an Index| Adding, Viewing and Editing Data#adding-an-index-to-the-sample-table]]
+<li> [[Table Viewing| Adding, Viewing and Editing Data#table-viewing ]]
+<li> [[Table Editing| Adding, Viewing and Editing Data#table-editing ]]
+<li> [[Mock JSON Data| Adding, Viewing and Editing Data#mock-json-data]]
 </ol>
 <li> [[Frequently Asked Questions (FAQs)|Frequently Asked Questions (FAQs)]]
 <ol>
