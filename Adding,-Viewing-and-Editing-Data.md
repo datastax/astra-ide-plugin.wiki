@@ -103,7 +103,7 @@ Return to the IDE and open the table by double clicking on the appropriate table
 
 [[images/load_data_a8.png]]
 
-## Adding an index to the sample table
+## Adding an Index
 To add an index first open the DataStax Astra dashboard, then select the desired DB and selected Connect from the tabs in the main view.
 [[images/create_index_1.png]]
 [[images/create_index_2.png]]
