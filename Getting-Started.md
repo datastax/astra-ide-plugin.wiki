@@ -6,8 +6,8 @@
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "DataStax Astra DB Explorer"</kbd> >
   <kbd>Install Plugin</kbd>
 
-[[images/settings_install.png]]
-[[images/settings_install_restart.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/settings_install.png" width="1440px" height="900px" />
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/settings_install_restart.png" width="1440px" height="900px" />
   
 ### Manually
 
@@ -15,7 +15,7 @@
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install Plugin from Disk...</kbd>
   
 (Note: Read [[Building the Plugin|Building the Plugin]] for help with building from the source)
-[[images/side_load.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/side_load.png" width="1440px" height="900px" />
 
 ### JetBrains Marketplace
 The plugin can also be found on the JetBrains Marketplace website by searching DataStax Astra DB Explorer or [clicking this link](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer).
