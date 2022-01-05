@@ -99,7 +99,7 @@ At the bottom of the page you will type and select an index. As of writing this 
 [[images/load_data_a6.png]]
 Select the keyspace to put the data in.
 [[images/load_data_a7.png]]
-Return to the IDE and open the table by double clicking on the appropriate table in the plugin explorer. (NOTE: As of the writing of this Doc right clicking and opening the w
+Return to the IDE and open the table by double clicking on the appropriate table in the plugin explorer. (NOTE: As of the writing of this Doc right clicking and opening the menu will lock the IDE)
 
 [[images/load_data_a8.png]]
 
