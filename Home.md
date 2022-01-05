@@ -3,7 +3,6 @@
 This documentation serves as a guide and reference for using Astra DB in JetBrains products with the official DataStax plugin.
 
 ***
-# Table of Contents
 <ol> 
 <li> [[Getting Started|Getting-Started]]
 <ol>
