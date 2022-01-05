@@ -1,9 +1,9 @@
 ## Installation
 
 ### Using IDE built-in plugin system:
-  Follow the steps be
+  Follow the steps below, then select restart.
 
-  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "DataStax Astra "</kbd> >
+  <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>Marketplace</kbd> > <kbd>Search for "DataStax Astra DB Explorer"</kbd> >
   <kbd>Install Plugin</kbd>
 
 [[images/settings_install.png]]
@@ -14,9 +14,10 @@
   Download the [latest release](https://github.com/datastax/astra-ide-plugin/releases) and install it manually using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
   
-[[images/side_load.png]]
+[[images/side_load.png]]'
+
 ### JetBrains Marketplace
-The plugin can also be found on the JetBrains Marketplace([link](https://plugins.jetbrains.com/))
+The plugin can also be found on the JetBrains Marketplace by searching DataStax Astra DB Explorer or [clicking this link](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer).
 
 ## Register
 Before using the plugin you must create an account by registering on the DataStax website. ([Registration Link](https://astra.datastax.com/register))
