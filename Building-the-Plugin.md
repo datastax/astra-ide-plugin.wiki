@@ -14,7 +14,7 @@ Wait for the "Build Success" message to print in the Run tool window console (Fi
 [[images/build_project.png]]
 
 **Figure 4:**
-[[images/build_project_success.png]]
+[[images/build_success.png]]
 
 **Figure 5:**
 [[images/build_import.png]]
