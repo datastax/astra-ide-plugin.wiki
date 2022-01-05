@@ -36,5 +36,6 @@ This documentation serves as a guide and reference for using Astra DB in JetBrai
 <li> [[ What does this error message mean?| Frequently-Asked-Questions-(FAQs)#what-does-this-error-message-mean ]]
 <li> [[ Why can't I do every/all operations?| Frequently-Asked-Questions-(FAQs)#why-cant-i-do-everyall-operations ]]
 </ol>
+<li> [[Building the Plugin|Building the Plugin]]
 <li> [[Road Map|Road Map]]
 </ol>
