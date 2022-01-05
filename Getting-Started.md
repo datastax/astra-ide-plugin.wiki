@@ -15,6 +15,7 @@
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install Plugin from Disk...</kbd>
   
 (Note: Read [[Building the Plugin|Building the Plugin]] for help with building from the source)
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/git_hub_package.png" style="height: 900px" />
 <img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/side_load.png" style="height: 900px" />
 
 ### JetBrains Marketplace
