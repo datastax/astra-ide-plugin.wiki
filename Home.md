@@ -21,12 +21,16 @@ This documentation serves as a guide and reference for using Astra DB in JetBrai
 <li> [[ Plugin Control| Astra-Explorer-View#plugin-control ]]
 <li> [[ Database Operations| Astra-Explorer-View#database-operations ]]
 </ol>
-<li> [[Viewing and Editing Data|Viewing and Editing Data]]
+<li> [[Viewing and Editing Data|Adding,Viewing-and-Editing-Data]]
 <ol>
-<li> [[ Document Browsing| Viewing-and-Editing-Data#document-browsing ]]
-<li> [[ Document Editing| Viewing-and-Editing-Data#document-editing ]]
-<li> [[ Table Viewing| Viewing-and-Editing-Data#table-viewing ]]
-<li> [[ Table Editing| Viewing-and-Editing-Data#table-editing ]]
+<li> [[Adding Sample Documents| Adding,Viewing-and-Editing-Data#adding-sample-json-data]]
+<li> [[Document Browsing| Adding,Viewing-and-Editing-Data#document-browsing ]]
+<li> [[Document Editing| Adding,Viewing-and-Editing-Data#document-editing ]]
+<li> [[Adding Sample Table Data| Adding,Viewing-and-Editing-Data#adding-sample-table-data]]
+<li> [[Adding an Index| Adding,Viewing-and-Editing-Data#adding-an-index-to-the-sample-table]]
+<li> [[Table Viewing| Adding,Viewing-and-Editing-Data#table-viewing ]]
+<li> [[Table Editing| Adding,Viewing-and-Editing-Data#table-editing ]]
+<li> [[Mock JSON Data| Adding,Viewing-and-Editing-Data#mock-json-data]]
 </ol>
 <li> [[Frequently Asked Questions (FAQs)|Frequently Asked Questions (FAQs)]]
 <ol>
