@@ -23,54 +23,55 @@ The plugin can also be found on the JetBrains Marketplace website by searching D
 ## Register
 Before using the plugin you must create an account by registering on the DataStax website. ([Registration Link](https://astra.datastax.com/register))
 
-[[images/register.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/register.png" style="height: 900px" />
 
 After creating an account you should receive a verification email. Once the account is active (you should see the dashboard as below), you're ready to generate a key in the plugin.
 
-[[images/dashboard.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/dashboard.png" style="height: 900px" />
 
 ## Login and Generate Token
 When the plugin is loaded with no configuration file the plugin will ask the user to get a token. 
 
-[[images/no_config_b.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/no_config_b.png" style="height: 900px" />
 
 Clicking the notification link will open a CEF browser window with the Astra DB login page.
 
-[[images/astra_login_b.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/astra_login_b.png" style="height: 900px" />
 
 Once logged in the browser will load the user's dashboard, and close after obtaining the credentials needed for token generation.
 
-[[images/login_loading.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/login_loading.png" style="height: 900px" />
 
 A popup will appear alerting the user that continuing will generate an admin level token in the associated DataStax account.
 
-[[images/agree_and_create_token_b.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/agree_and_create_token_b.png" style="height: 900px" />
 
 After agreeing the plugin will request DataStax to generate a token and should reload after a short timeout. The plugin will also open the config file so the user can verify a token has been inserted into it.
 
-[[images/generate_timeout_fix.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/generate_timeout_fix.png" style="height: 900px" />
 
 Once loaded the Astra Explorer Tool Window will be populated with the databases available to role for the given token selected in the profiles list. If the the explorer window does not auto refresh the user should reload the Astra Config File by clicking the link in the notifications. 
 
-[[images/plugin_loaded.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/plugin_loaded.png" style="height: 900px" />
+
 ## Creating Other Tokens
 To generate a token for a different role users must navigate to the Organization Settings from the DataStax dashboard. 
 
-[[images/dashboard_token_gen.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/dashboard_token_gen.png" style="height: 900px" />
 
 Once on this page the user should select the Token Management from the menu on the left.
 
-[[images/org_settings_token_gen.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/org_settings_token_gen.png" style="height: 900px" />
 
 Next the user should select the desired role from the drop-down list, then select the Generate Token button.
 
-[[images/select_role.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/select_role.png" style="height: 900px" />
 
-[[images/generate_token.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/generate_token.png" style="height: 900px" />
 
 Before continuing it is _**highly**_ recommended that users download the token. Once a user has navigated away from this page the token can not be retrieved, and another token must be created.
 
-[[images/new_token.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/new_token.png" style="height: 900px" />
 
 To use the new token in the DataStax plugin users should copy and paste the token field value into the Astra Config File, **save the file**, then select Reload Profiles in the Astra Explorer. Not saving the file will result in loading the previous version in storage. For more help with this please see the Astra Config File section and Plugin Control section of the Astra Explorer topic.
 
@@ -85,16 +86,16 @@ There are three error conditions for loading the file:
 > * There are multiple profiles with the same name.
 > * There are missing quotations or profile names with spaces.
 
-[[images/error_cond_2.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/error_cond_2.png" style="height: 900px" />
 
 3. The config file exist, and it can load, but either the token format is wrong or the token is not valid.
 Condition two will result in the error below being displayed. (All profiles with valid tokens will load)
 
-[[images/error_cond_3.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/error_cond_3.png" style="height: 900px" />
 
 Note the More Info link in the notification. This will create a popup which displays additional information about the invalid tokens. 
 
-[[images/error_cond_more_info.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/error_cond_more_info.png" style="height: 900px" />
 ### Formatting Profile Names
 Generally there are three (3) rules for profiles in the Astra Config File:
 1. Profile names must be unique.
@@ -107,4 +108,4 @@ Additionally the following behavior should be noted:
 * Multiple profiles can contain the same token.
 * Examples of functional profile names can be seen in the picture below.
 
-[[images/config_file.png]]
+<img src="https://raw.githubusercontent.com/wiki/datastax/astra-ide-plugin/images/config_file.png" style="height: 900px" />
