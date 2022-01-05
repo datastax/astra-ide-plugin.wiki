@@ -18,7 +18,7 @@
 [[images/side_load.png]]
 
 ### JetBrains Marketplace
-The plugin can also be found on the JetBrains Marketplace by searching DataStax Astra DB Explorer or [clicking this link](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer).
+The plugin can also be found on the JetBrains Marketplace website by searching DataStax Astra DB Explorer or [clicking this link](https://plugins.jetbrains.com/plugin/17013-datastax-astra-db-explorer).
 
 ## Register
 Before using the plugin you must create an account by registering on the DataStax website. ([Registration Link](https://astra.datastax.com/register))
