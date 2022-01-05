@@ -6,7 +6,7 @@
   <kbd>Install Plugin</kbd>
 
 [[images/settings_install.png]]
-[[images/settings_restart.png]]
+[[images/settings_install_restart.png]]
   
 - Manually:
 
